@@ -5,6 +5,7 @@ import type { Project } from "@/lib/projects";
 import { ProjectPreviewPanel } from "@/components/project/ProjectPreviewPanel";
 import { AnimatedPanel } from "@/components/ui/AnimatedPanel";
 import { useScrollReveal } from "@/hooks/useScrollReveal";
+import { SectionHeading } from "@/components/motion/SectionHeading";
 
 type ProjectIndexSectionProps = {
   projects: Project[];
@@ -62,15 +63,11 @@ export function ProjectIndexSection({ projects }: ProjectIndexSectionProps) {
       id="index"
       className="reveal-init border-b border-[#D6D1C7] px-4 py-16 sm:px-6 md:px-16 md:py-28 dark:border-[#3A352F]"
     >
-      <div className="reveal-init mb-8 flex items-end justify-between border-b border-[#D6D1C7] pb-5 md:mb-12 md:pb-6 dark:border-[#3A352F]">
-        <h2 className="reveal-item delay-200 font-display text-3xl font-light sm:text-4xl md:text-6xl">
-          Index
-        </h2>
-
-        <p className="reveal-item delay-300 font-mono text-[10px] uppercase tracking-[0.25em] text-[#6E6A62] sm:text-xs dark:text-[#A8A196]">
-          {projects.length} projets
-        </p>
-      </div>
+      <SectionHeading
+        number="01"
+        title="Projets"
+        aside={`${projects.length} projets`}
+      />
 
       <ul className="divide-y divide-[#D6D1C7] border-y border-[#D6D1C7] dark:divide-[#3A352F] dark:border-[#3A352F]">
         {projects.map((project,index) => {
