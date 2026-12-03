@@ -5,8 +5,8 @@
   Elles alimentent les classes Tailwind font-sans, font-display et font-mono.
 */
 @theme inline {
-  --font-sans: var(--font-body-src), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-display-src), Georgia, serif;
+  --font-sans: var(--font-poppins-src), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-poppins-src), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-mono-src), ui-monospace, monospace;
 }
 

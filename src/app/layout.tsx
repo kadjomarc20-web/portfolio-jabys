@@ -1,17 +1,13 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, IBM_Plex_Sans, IBM_Plex_Mono } from "next/font/google";
+import { Poppins, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
 import ThemeProvider from "@/context/ThemeContext";
-const displayFont = Fraunces({
-  subsets: ["latin"],
-  variable: "--font-display-src",
-  display: "swap",
-});
 
-const bodyFont = IBM_Plex_Sans({
+// Poppins pour les titres et le texte ; la mono reste pour les petites étiquettes
+const poppins = Poppins({
   subsets: ["latin"],
-  weight: ["400", "500"],
-  variable: "--font-body-src",
+  weight: ["300", "400", "500"],
+  variable: "--font-poppins-src",
   display: "swap",
 });
 
@@ -54,7 +50,7 @@ export default function RootLayout({
     <html
       lang="fr"
       suppressHydrationWarning
-      className={`${displayFont.variable} ${bodyFont.variable} ${monoFont.variable}`}
+      className={`${poppins.variable} ${monoFont.variable}`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
