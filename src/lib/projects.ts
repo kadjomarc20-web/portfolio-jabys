@@ -9,105 +9,59 @@ export type Project = {
   tools: string[];
   summary: string;
   intention: string;
-  pdfUrl: string;
+  /** Image d’aperçu, ex. "/images/projets/projet-01/couverture.jpg" */
+  cover?: string;
+  /** Dossier PDF complet, ex. "/pdf/projet-01.pdf" */
+  pdfUrl?: string;
   layout: "image-left" | "image-right" | "full-width";
 };
 
+// À COMPLÉTER avec Samuel : surface, lieu exact, plans, rendus, photos.
+// Les champs non connus restent à "À préciser" plutôt que d’être inventés.
 export const projects: Project[] = [
   {
-    id: "projet-01",
+    id: "plans-batim-concept",
     number: "01",
-    title: "Maison Lumière",
-    year: 2025,
-    location: "Lyon",
-    typology: "Habitat individuel",
-    scale: "120 m²",
-    tools: ["Rhino", "V-Ray", "AutoCAD"],
-    summary:
-      "Exploration des seuils entre ombre, lumière et matière.",
-    intention:
-      "Ce projet travaille la maison comme un filtre lumineux. Les ouvertures ne sont pas de simples vides dans la paroi, mais des instruments de mesure de la lumière.",
-    pdfUrl: "/pdf/projet-01.pdf",
-    layout: "image-left",
-  },
-  {
-    id: "projet-02",
-    number: "02",
-    title: "Pavillon Concret",
-    year: 2024,
-    location: "Marseille",
-    typology: "Équipement culturel",
-    scale: "350 m²",
-    tools: ["Revit", "Lumion", "Photoshop"],
-    summary:
-      "Un volume brut ouvert sur la lumière méditerranéenne.",
-    intention:
-      "Le pavillon se présente comme un objet simple posé dans le paysage. Sa masse apparente contraste avec la légèreté des espaces intérieurs.",
-    pdfUrl: "/pdf/projet-02.pdf",
-    layout: "image-right",
-  },
-  {
-    id: "projet-03",
-    number: "03",
-    title: "Atelier Bois",
-    year: 2023,
-    location: "Strasbourg",
-    typology: "Espace de travail",
-    scale: "80 m²",
-    tools: ["SketchUp", "Enscape", "Illustrator"],
-    summary:
-      "Structure légère, matière chaude, spatialité artisanale.",
-    intention:
-      "L’atelier est conçu comme un espace de fabrication où la structure participe directement à l’usage.",
-    pdfUrl: "/pdf/projet-03.pdf",
-    layout: "full-width",
-  },
-  {
-    id: "projet-04",
-    number: "04",
-    title: "Seuil Urbain",
-    year: 2025,
-    location: "Nantes",
-    typology: "Espace public",
-    scale: "1 200 m²",
-    tools: ["AutoCAD", "Rhino", "InDesign"],
-    summary:
-      "Requalifier une lisière urbaine par la marche et le regard.",
-    intention:
-      "Ce projet interroge la frontière entre quartier, parc et infrastructure. Le seuil devient un espace intermédiaire.",
-    pdfUrl: "/pdf/projet-04.pdf",
-    layout: "image-left",
-  },
-  {
-    id: "projet-05",
-    number: "05",
-    title: "Habitation Légère",
-    year: 2024,
-    location: "Bordeaux",
-    typology: "Logement collectif",
-    scale: "6 logements",
-    tools: ["Revit", "V-Ray", "Photoshop"],
-    summary:
-      "Un immeuble bas, perméable, organisé autour de patios.",
-    intention:
-      "L’habitation collective est pensée comme un petit village vertical. Chaque logement dispose d’un patio planté.",
-    pdfUrl: "/pdf/projet-05.pdf",
-    layout: "image-right",
-  },
-  {
-    id: "projet-06",
-    number: "06",
-    title: "Résonances",
+    title: "Plans architecturaux",
     year: 2026,
-    location: "Paris",
-    typology: "Installation temporaire",
-    scale: "200 m²",
-    tools: ["Grasshopper", "Rhino", "After Effects"],
+    location: "Batim Concept",
+    typology: "Conception / dessin",
+    scale: "À préciser",
+    tools: ["Revit", "AutoCAD"],
     summary:
-      "Une installation qui traduit le mouvement en matière.",
+      "Élaboration de plans architecturaux en tant que concepteur – dessinateur.",
     intention:
-      "Résonances explore la relation entre son, lumière et paroi. L’installation devient un paysage intérieur instable.",
-    pdfUrl: "/pdf/projet-06.pdf",
+      "Mission d’août à novembre 2026 : conception et dessin des plans, puis suivi de chantier. Plans, coupes et rendus à ajouter.",
+    layout: "image-left",
+  },
+  {
+    id: "chantier-bkd",
+    number: "02",
+    title: "Suivi de chantier",
+    year: 2026,
+    location: "BKD Construction",
+    typology: "Chantier · finitions",
+    scale: "À préciser",
+    tools: ["AutoCAD"],
+    summary:
+      "Stage de trois mois en suivi de chantier et de finitions.",
+    intention:
+      "Stage d’avril à juillet 2026 chez BKD Construction et Rénovation. Photos de chantier et comptes rendus à ajouter.",
+    layout: "image-right",
+  },
+  {
+    id: "projet-etudes",
+    number: "03",
+    title: "Projet d’études",
+    year: 2025,
+    location: "HEGES",
+    typology: "Bâtiment",
+    scale: "À préciser",
+    tools: ["Revit", "Twinmotion", "D5 Render"],
+    summary:
+      "Projet réalisé pendant la Licence Pro Génie Civil option Bâtiment.",
+    intention:
+      "Maquette Revit, plans et rendus Twinmotion / D5 à ajouter.",
     layout: "full-width",
   },
 ];

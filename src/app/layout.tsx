@@ -24,11 +24,11 @@ const monoFont = IBM_Plex_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Samuel Yapo — Portfolio d’architecture",
+    default: "Samuel Yapo — Dessinateur / Concepteur Bâtiment",
     template: "%s — Samuel Yapo",
   },
   description:
-    "Portfolio d’architecture étudiant : six projets explorant la matière, la lumière, la structure et l’usage. Plans, rendus, maquettes et dossiers PDF.",
+    "Portfolio de Samuel Yapo, étudiant en Génie Civil option Bâtiment à Abidjan : plans Revit et AutoCAD, rendus Twinmotion / D5 et suivi de chantier.",
 };
 
 export const viewport: Viewport = {

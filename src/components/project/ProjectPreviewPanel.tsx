@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Project } from "@/lib/projects";
 
 type ProjectPreviewPanelProps = {
@@ -11,13 +12,23 @@ export function ProjectPreviewPanel({ project }: ProjectPreviewPanelProps) {
         {/* Image d’aperçu */}
         <div className="md:col-span-5">
           <div className="relative aspect-[4/3] w-full overflow-hidden border border-[#D6D1C7] bg-[#E7E2D8] dark:border-[#3A352F] dark:bg-[#221F1C]">
-            <div className="flex h-full w-full items-center justify-center p-4 text-center sm:p-6">
-              <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-[#6E6A62] sm:text-xs dark:text-[#A8A196]">
-                Image d’aperçu
-                <br />
-                à intégrer ici
-              </span>
-            </div>
+            {project.cover ? (
+              <Image
+                src={project.cover}
+                alt={`Aperçu du projet ${project.title}`}
+                fill
+                sizes="(min-width: 768px) 40vw, 100vw"
+                className="object-cover"
+              />
+            ) : (
+              <div className="flex h-full w-full items-center justify-center p-4 text-center sm:p-6">
+                <span className="font-mono text-[10px] uppercase tracking-[0.25em] text-[#6E6A62] sm:text-xs dark:text-[#A8A196]">
+                  Visuels
+                  <br />
+                  à venir
+                </span>
+              </div>
+            )}
           </div>
         </div>
 
@@ -66,24 +77,19 @@ export function ProjectPreviewPanel({ project }: ProjectPreviewPanelProps) {
           </dl>
 
           {/* Actions */}
-          <div className="mt-8 flex flex-col gap-3 sm:mt-10 sm:flex-row sm:flex-wrap sm:gap-5">
-            <a
-              href={`#${project.id}`}
-              className="inline-flex min-h-[44px] w-full items-center justify-center gap-3 border border-[#1F1D1A] px-5 py-3 font-mono text-[10px] uppercase tracking-[0.25em] text-[#1F1D1A] transition-colors hover:bg-[#1F1D1A] hover:text-[#F3F1EC] active:bg-[#1F1D1A] active:text-[#F3F1EC] sm:w-auto sm:text-xs dark:border-[#F3F1EC] dark:text-[#F3F1EC] dark:hover:bg-[#F3F1EC] dark:hover:text-[#141312] dark:active:bg-[#F3F1EC] dark:active:text-[#141312]"
-            >
-              Fiche complète
-              <span aria-hidden="true">→</span>
-            </a>
-
-            <a
-              href={project.pdfUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-[44px] w-full items-center justify-center gap-3 border border-[#D6D1C7] px-5 py-3 font-mono text-[10px] uppercase tracking-[0.25em] text-[#6E6A62] transition-colors hover:border-[#1F1D1A] hover:text-[#1F1D1A] active:border-[#1F1D1A] active:text-[#1F1D1A] sm:w-auto sm:text-xs dark:border-[#3A352F] dark:text-[#A8A196] dark:hover:border-[#F3F1EC] dark:hover:text-[#F3F1EC] dark:active:border-[#F3F1EC] dark:active:text-[#F3F1EC]"
-            >
-              Dossier PDF
-            </a>
-          </div>
+          {project.pdfUrl && (
+            <div className="mt-8 sm:mt-10">
+              <a
+                href={project.pdfUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[44px] w-full items-center justify-center gap-3 border border-[#1F1D1A] px-5 py-3 font-mono text-[10px] uppercase tracking-[0.25em] text-[#1F1D1A] transition-colors hover:bg-[#1F1D1A] hover:text-[#F3F1EC] sm:w-auto sm:text-xs dark:border-[#F3F1EC] dark:text-[#F3F1EC] dark:hover:bg-[#F3F1EC] dark:hover:text-[#141312]"
+              >
+                Dossier PDF
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          )}
         </div>
       </div>
     </div>

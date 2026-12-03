@@ -1,18 +1,14 @@
 export const profile = {
   name: "Samuel Yapo",
-  role: "Étudiant en Genie Civil-Batiment",
-  period: "2022 — 2025",
-  headline: "Travailler la lumière comme matériau.",
+  role: "Dessinateur / Concepteur · Bâtiment",
+  period: "Abidjan, Côte d’Ivoire",
+  headline: "Du plan au chantier.",
   introduction:
-    "Portfolio de six projets personnels explorant la matière, la structure, la lumière et l’usage. Chaque dossier est présenté ici comme une séquence d’exposition, puis consultable en PDF complet.",
+    "Étudiant en Génie Civil option Bâtiment, formé à la conception et au dessin technique sur Revit et AutoCAD, avec une pratique de la visualisation 3D (Twinmotion, D5 Render). Expérience en élaboration de plans architecturaux et en suivi de finitions sur chantier.",
   portraitPath: "/images/profil/portrait.jpg",
-  portraitAlt: "Portrait de l’étudiant en architecture",
-  portraitCaption: "Samuel Yapo — atelier, 2026",
-  cvUrl: "/pdf/cv-prenom-nom.pdf",
-  email: "contact@exemple.com",
-  meta: [
-    "6 projets",
-    "Plans / rendus / maquettes",
-    "Dossiers PDF",
-  ],
+  portraitAlt: "Portrait de Samuel Yapo",
+  portraitCaption: "Samuel Yapo — Abidjan",
+  cvUrl: "/pdf/cv-samuel-yapo.pdf",
+  email: "samuelyapo.40097885@gmail.com",
+  meta: ["Revit / AutoCAD", "Rendus Twinmotion / D5", "Suivi de chantier"],
 };
